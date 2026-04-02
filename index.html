@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salwa's Portfolio | Digital Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="logo_music.jpg" alt="Salwa Logo" class="logo-img">
+            <span class="logo-text">auliwave</span>
+        </div>
+        
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li> 
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#project">Activity</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="home" id="home">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="greeting">Hi there!</p>
+                    <h1>I'm <span>Salwa Aulia</span></h1>
+                    <h3 class="dynamic-txt-wrapper">
+                        <span id="dynamic-text"></span><span class="cursor">|</span>
+                    </h3>
+                    <p class="description">Bridging math and tech through AI. I love turning complex logic into smart solutions and I'm always excited to learn something new.</p>
+                    <div class="btn-group">
+                        <a href="#contact" class="btn">Get in Touch</a>
+                        <a href="#project" class="btn-outline">My Work</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="blob-frame">
+                        <img src="wawa.jpg" alt="Salwa Aulia Portrait">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <section class="about" id="about">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>
+                    Halo! Saya <strong>Salwa Aulia</strong>, mahasiswi Matematika Murni di <strong>UIN Sunan Kalijaga</strong>. 
+                    Bagi saya, matematika bukan sekadar angka, melainkan bahasa universal untuk memecahkan masalah kompleks.
+                </p>
+                <p>
+                    Saat ini saya sedang mendalami dunia <strong>AI</strong> dan <strong>Data</strong>. 
+                    Saya percaya bahwa pondasi logika yang kuat dari matematika adalah kunci untuk membangun teknologi masa depan yang cerdas dan bermanfaat bagi siapapun.
+                </p>
+                <div class="personal-interests">
+                    <div class="interest-tag">#MathStudents</div>
+                    <div class="interest-tag">#TechEnthusias</div>
+                    <div class="interest-tag">#AI&Data</div>
+                    <div class="interest-tag">#MusicLover</div>
+                </div>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <span class="stat-number">2nd</span>
+                     <span class="stat-desc">Semester Student</span>
+                 </div>
+
+            <div class="stat-item">
+                <span class="stat-number">∞</span>
+                <span class="stat-desc">Curiosity & Learning</span>
+            </div>
+
+            <div class="stat-item">
+                <span class="stat-number">5</span>
+                <span class="stat-desc">Playlist of Music</span>
+            </div>
+        </div>
+    </div>  
+    </div>
+    </section>
+
+        <section class="skills" id="skills">
+            <div class="container">
+                <h2 class="section-title">Core Skills</h2>
+                <div class="bento-grid-skills">
+                    <div class="skill-item">
+                        <img src="canva.jpeg" alt="Canva Icon">
+                        <h4>Canva</h4>
+                        <p>A creative corner where I weave stories and paint memories</p>
+                    </div>
+                    <div class="skill-item">
+                        <img src="capcut.png" alt="Capcut Icon">
+                        <h4>CapCut</h4>
+                        <p>Short-form content and cinematic editing</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="project" id="project">
+            <div class="container">
+                <h2 class="section-title">Activities & Projects</h2>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-image-box">
+                            <img src="doc_mathmonth.jpeg" alt="MathMonth 2025 Documentation">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Committee</span>
+                            <h3>MathMonth 2025</h3>
+                            <p>Bagian dari divisi PDD (Publikasi, Dekorasi, Dokumentasi). Bertanggung jawab untuk mengabadikan momen acara dan tampilan visual yang menarik.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card">
+                        <div class="project-image-box">
+                            <img src="codcamp_dbs.jpg" alt="AI Engineering Camp Documentation">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Learning</span>
+                            <h3>Coding Camp 2026 | AI Engineer</h3>
+                            <p>Mendalami algoritma Machine Learning dan pengolahan dataset menggunakan Python.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section-title">Let's Talk</h2>
+                <div class="contact-card">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="senderName">Nama Lengkap</label>
+                            <input type="text" id="senderName" name="name" placeholder="Masukkan nama Anda..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="senderEmail"></label>
+                            <input type="email" id="senderEmail" name="email" value="auliasya4071@gmail.com" placeholder="www@gmail.com" required hidden>
+                        </div>
+                        <div class="form-group">
+                            <label for="senderMessage">Pesan</label>
+                            <textarea id="senderMessage" name="message" rows="4" placeholder="Ketik pesan..." required></textarea>
+                        </div>
+                        <button type="submit" id="btn-kirim" class="btn btn-full">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+</section>
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    </main>
+
+    <footer>
+        <div class="socials">
+            <a href="https://instagram.com/slwaaulii/" target="_blank"><img src="logo_ig.jpg" alt="Instagram" class="social-icon"></a>
+            <a href="https://x.com/auliwave/" target="_blank"><img src="logo x.jpg" alt="Twitter" class="social-icon"></a>
+            <a href="https://www.linkedin.com/in/salwa-aulia-33ab59373" target="_blank"><img src="logo linked.jpg" alt="LinkedIn" class="social-icon"></a>
+        </div>
+        <p>&copy; 2026</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
